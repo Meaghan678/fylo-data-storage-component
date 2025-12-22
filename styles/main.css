@@ -85,3 +85,56 @@ body{
     width: 16px;
 }
 
+.storage{
+    background-color: hsl(228, 56%, 26%);
+    border-radius: 5px;
+}
+
+.bubble{
+    background-color: white;
+    border-radius: 5px 5px 0 5px;
+    position: relative; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.bubble::after{
+    content: "";
+    position: absolute;
+    bottom: -20px; 
+    right: 0;      
+    border-left: 20px solid transparent;
+    border-right: 0px solid transparent;
+    border-top: 20px solid white;
+}
+
+.number{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.number-one{
+    font-size: 40px;
+    font-weight: 800;
+}
+
+.number-eight{
+    font-size: 40px;
+    font-weight: 800;
+    transform: translateY(-2px); 
+}
+
+.number-five{
+    font-size: 40px;
+    font-weight: 800;
+    transform: translateY(3px);
+}
+
+.left{
+    font-size: 12px;
+    font-weight: bold;
+    color: hsl(229, 7%, 55%);
+}
