@@ -10,7 +10,7 @@ body{
     background-color:  hsl(229, 57%, 11%);
     background-image: url(../assets/bg-desktop.png);
     background-repeat: no-repeat;
-    background-size: 100% 55%;
+    background-size: 100% 50%;
     background-position: bottom center;
 }
 
@@ -19,6 +19,8 @@ body{
     justify-content: center;
     align-items: center;
     gap: 30px;
+    min-height: 100vh;
+    width: 100%;
 }
 
 .fylo{
@@ -104,8 +106,8 @@ body{
     padding: 10px;
     width: 180px;
     position: absolute;
-    bottom: 20px;
-    left: 70px;
+    bottom: 105px;
+    left: 240px;
 }
 
 .bubble::after{
