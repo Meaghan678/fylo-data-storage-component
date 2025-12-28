@@ -205,3 +205,37 @@ body{
 }
 
 
+@media (max-width: 480px) {
+    body{
+        background-size: cover;
+    }
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .storage{
+        max-width: 100%;
+        width: 250px;
+    }
+    
+    .bubble{
+        border-radius: 8px;
+        position: absolute;
+        padding: 30px;
+        width: 150px;
+        top: 110px;
+        left: 50px;
+    }
+
+    .bubble::after{
+        display: none;
+    }
+
+    .gb{
+        margin-bottom: 35px;
+    }
+}
